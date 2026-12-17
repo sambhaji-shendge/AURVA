@@ -16,8 +16,8 @@ function Login() {
 
     try {
       const endpoint = isRegister
-        ? "http://localhost:5000/api/register"
-        : "http://localhost:5000/api/login";
+        ? "https://aurva-backend.onrender.com/api/register"
+        : "https://aurva-backend.onrender.com/api/login";
 
       const body = isRegister
         ? { name, email, password }
